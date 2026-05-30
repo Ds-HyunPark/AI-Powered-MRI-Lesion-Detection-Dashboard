@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Local training data and generated dataset splits
+backend/MRI Brain.yolov8-obb/train/
+backend/MRI Brain.yolov8-obb/train/**
+backend/MRI Brain.yolov8-obb/valid/
+backend/MRI Brain.yolov8-obb/valid/**
+backend/MRI Brain.yolov8-obb/test/
+backend/MRI Brain.yolov8-obb/test/**
+backend/MRI Brain.yolov8-obb/_generated/
+backend/MRI Brain.yolov8-obb/_generated/**
+
+# Training runs and downloaded base weights
+runs/
+backend/runs/
+backend/yolo*.pt
+backend/yolov*.pt
+
+# Keep the portfolio demo model, but ignore any other ad-hoc checkpoints
+*.pth
+!backend/app/models/obb/best.pt
+!backend/app/models/obb/metrics.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
